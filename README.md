@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sudhanshu1402/multi-region-mongo-patterns/main/assets/hero.svg" width="100%" alt="multi-region-mongo-patterns: a giant 409, what a write gets when its region breaks the tenant&#x27;s residency. Nothing is stored. Shard key region then tenantId, zones EU Frankfurt, USA Virginia, KSA Riyadh. Atlas zone sharding for GDPR and PDPL, a reference implementation." />
+<a href="https://sudhanshu1402.github.io/#demo/multi-region-mongo-patterns"><picture><source media="(max-width: 600px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" width="100%" alt="multi-region-mongo-patterns · Where can this record go? Try the interactive demo."></picture></a>
 
 [![CI](https://github.com/sudhanshu1402/multi-region-mongo-patterns/actions/workflows/ci.yml/badge.svg)](https://github.com/sudhanshu1402/multi-region-mongo-patterns/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
