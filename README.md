@@ -6,7 +6,11 @@
 
 </div>
 
-MongoDB Atlas zone-sharding patterns for data residency (GDPR, Saudi PDPL): tenant data pinned to its legal jurisdiction behind one connection string. Schema, shard keys, and query patterns only; a local MongoDB stands in for the topology, so zone routing itself needs a real Atlas cluster. A patterns reference, not a compliance product; why zone sharding beats a cluster-per-region in [docs/DESIGN.md](docs/DESIGN.md).
+# Regional writes with MongoDB Atlas
+
+If a user belongs to a tenant in the EU, what happens when a request specifies the USA? The [residency check](src/residency.ts) returns HTTP 409 before the write. An unknown tenant returns 404.
+
+This reference separates application validation from storage placement. The application checks the tenant’s region. Atlas zones determine where matching shard keys live.
 
 ## Architecture
 
